@@ -1,4 +1,4 @@
-# Guia Completo para Rodar o Gerador de Trabalhos Acadêmicos no VSCode
+# Guia Para Rodar o Gerador de Trabalhos Acadêmicos no VSCode
 
 Este guia passo a passo irá orientá-lo sobre como executar o script que gera um trabalho acadêmico em formato PDF, seguindo as normas **ABNT**, usando **Tkinter** para a interface gráfica e **FPDF** para gerar o PDF.
 
